@@ -29,8 +29,6 @@
   <img src="https://skillicons.dev/icons?i=java,py,cs,js,ts,react,fastapi,spring,docker,kubernetes,aws,azure,postgres,mongodb,git,github,githubactions,jenkins,postman&theme=dark" alt="Tech icons" />
 </p>
 
-> The tech icons above are rendered by the skillicons.dev service from the list in the image URL, so adding or removing a tool means editing that URL.
-
 ---
 
 ### 📊 GitHub Stats & Analytics
@@ -49,8 +47,6 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=lohith2507&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
 </div>
-
-> The stats, top-languages, and streak cards above are rendered live by third-party services on each page view, not by a workflow in this repo, so they may lag briefly or show cached numbers.
 
 ---
 
@@ -77,8 +73,6 @@
 <p align="center">
   <img src="https://trophy.ryglcloud.net/?username=lohith2507&theme=tokyonight&no-frame=true&margin-w=15&row=1&column=7" alt="Trophy" />
 </p>
-
-> The trophy row is also rendered live by a third-party service on each page view, so newly earned trophies can take a little while to appear.
 
 ---
 
@@ -127,7 +121,7 @@ I'm always open to collaborating on projects involving:
 - ☁️ Cloud architecture and DevOps
 - 🛠️ Developer tools and automation
 
-Reach out via [LinkedIn](https://www.linkedin.com/in/lohithveepuri/) or [Email](mailto:lohithveepuri@gmail.com)!
+Reach out via [LinkedIn](https://www.linkedin.com/) or [Email](mailto:lohithdattavarmaveepuri@gmail.com)!
 
 ---
 
@@ -135,6 +129,3 @@ Reach out via [LinkedIn](https://www.linkedin.com/in/lohithveepuri/) or [Email](
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=lohith2507&color=blueviolet" alt="Profile views" />
 </p>
-
-> The profile views counter above is rendered by komarev.com from the username in the image URL, so the count is cached and may lag behind real visits.
-
