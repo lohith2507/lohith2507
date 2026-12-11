@@ -17,7 +17,7 @@
 
 - 🔭 Software Engineer with experience in building secure, large-scale distributed systems
 - 🤖 Currently focused on LLM integration, RAG pipelines, and agentic AI tooling (LangGraph, MCP, function calling)
-- 🎓 M.S. in Computer Science
+- 🎓 M.S. in Computer Science, University of Central Missouri
 - 💡 Interested in developer tooling, AI/ML integration, and high-availability backend systems
 - 📫 Reach me at lohithdattavarmaveepuri@gmail.com
 
