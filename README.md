@@ -121,7 +121,7 @@ I'm always open to collaborating on projects involving:
 - ☁️ Cloud architecture and DevOps
 - 🛠️ Developer tools and automation
 
-Reach out via [LinkedIn](https://www.linkedin.com/) or [Email](mailto:lohithdattavarmaveepuri@gmail.com)!
+Reach out via [LinkedIn](https://www.linkedin.com/in/lohithveepuri/) or [Email](mailto:lohithdattavarmaveepuri@gmail.com)!
 
 ---
 
